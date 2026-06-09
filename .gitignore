@@ -1,1 +1,7 @@
 node_modules/
+# Generated Python artifacts
+__pycache__/
+*.py[cod]
+
+# Generated World Cup handoff archive
+/handoff_worldcup_2026.zip
